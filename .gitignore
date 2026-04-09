@@ -1,0 +1,31 @@
+# Ignore ALL build folders regardless of depth
+**/_build/
+**/Output/
+**/Debug/
+**/Release/
+**/settings/
+**/LST/
+**/OBJ/
+
+# Ignore IDE specific junk
+*.dep
+*.layout
+*.uvguix.*
+*.uvoptsx
+*.bak
+*.crf
+*.d
+*.o
+*.pbi
+*.pbd
+*.browse
+*.xcl
+*.dnx
+*.emSession
+v4.cm/
+
+# Ignore hex/binaries
+*.hex
+*.bin
+*.out
+hex/
