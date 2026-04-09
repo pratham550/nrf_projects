@@ -1,4 +1,4 @@
-# nRF52 BLE Scanning & Configuration System
+# nRF52 Based BLE Scanning & Configuration System
 
 [![Nordic Semiconductor](https://img.shields.io/badge/SoC-nRF52832-blue?style=for-the-badge&logo=nordic-semiconductor)](https://www.nordicsemi.com/)
 [![Bare Metal RTOS](https://img.shields.io/badge/RTOS-Bare--Metal-green?style=for-the-badge)](https://www.embedded.com/)
